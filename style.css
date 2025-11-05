@@ -1,0 +1,85 @@
+/* Основні стилі сторінки */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(135deg, #e0c3fc, #8ec5fc, #cfd9df);
+  color: #333;
+}
+
+/* Шапка сайту */
+header {
+  background: linear-gradient(90deg, #6a11cb, #2575fc);
+  color: white;
+  text-align: center;
+  padding: 30px 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2em;
+}
+
+/* Секції фільмів */
+.movie-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  padding: 50px 10%;
+  flex-wrap: wrap;
+  background-color: white;
+  margin: 40px auto;
+  border-radius: 20px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.movie-section.reverse {
+  flex-direction: row-reverse;
+  background-color: #f7f5fb;
+}
+
+.movie-text {
+  flex: 1 1 45%;
+}
+
+.movie-text h2 {
+  color: #6a11cb;
+  margin-bottom: 15px;
+  font-size: 1.8em;
+}
+
+.movie-text p {
+  font-size: 17px;
+  line-height: 1.6;
+  color: #444;
+}
+
+.movie-image {
+  flex: 1 1 45%;
+  display: flex;
+  justify-content: center;
+}
+
+.movie-image img {
+  width: 100%;
+  max-width: 400px;
+  border-radius: 15px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.movie-image img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+}
+
+/* Підвал */
+footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #222;
+  color: white;
+  margin-top: 40px;
+  border-top: 5px solid #6a11cb;
+}
